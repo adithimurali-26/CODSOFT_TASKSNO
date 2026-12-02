@@ -1,0 +1,19 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+
+# macOS metadata
+.DS_Store
+
+# Model weights
+*.h5
+*.pt
+*.onnx
+*.tflite
+
+# Environment variables & secrets
+.env
