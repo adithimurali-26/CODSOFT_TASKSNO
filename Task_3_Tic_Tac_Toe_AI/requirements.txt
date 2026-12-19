@@ -1,0 +1,4 @@
+# No external third-party packages are required.
+# This project uses Python's built-in standard library modules:
+# - tkinter (GUI)
+# - math (infinity bounds for Minimax / Alpha-Beta Pruning)
