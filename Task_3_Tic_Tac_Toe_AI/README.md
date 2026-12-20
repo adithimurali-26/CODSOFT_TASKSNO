@@ -34,6 +34,31 @@ A desktop Tic-Tac-Toe game built with Python and Tkinter where a human player (*
 
 ---
 
+## Project Structure
+
+```text
+Task_3_Tic_Tac_Toe_AI/
+├── tic_tac_toe.py      # Main Tkinter GUI application and Minimax AI engine
+├── requirements.txt    # Documents standard-library-only dependencies
+└── README.md           # Project documentation
+```
+
+---
+
+## Python and Tkinter Requirements
+
+- **Python**: Python 3.8 or higher (verified on Python 3.9.6)
+- **Tkinter**: Included with standard Python installations (verified on Tk 8.5 on macOS)
+- **Third-Party Packages**: None required
+
+Verify your environment with:
+```bash
+python3 --version
+python3 -c "import tkinter; print(tkinter.TkVersion)"
+```
+
+---
+
 ## How the Minimax Algorithm Works
 
 Tic-Tac-Toe is a **zero-sum, deterministic, two-player game** with perfect information. The Minimax algorithm models the game as a tree of all possible moves:
@@ -108,9 +133,24 @@ python3 tic_tac_toe.py
 
 ---
 
+## Troubleshooting
+
+- **`ModuleNotFoundError: No module named 'tkinter'`**:
+  - On macOS (Homebrew Python), install Tk support with `brew install python-tk`.
+  - On Ubuntu/Debian Linux, install it with `sudo apt-get install python3-tk`.
+- **macOS `DEPRECATION WARNING: The system version of Tk is deprecated...`**:
+  - This is a harmless system notice from macOS's built-in Python 3.9 / Tk 8.5 and does not affect gameplay. To silence it, run:
+    ```bash
+    TK_SILENCE_DEPRECATION=1 python3 tic_tac_toe.py
+    ```
+- **Window does not appear in front**:
+  - Check your Dock or application switcher for the `Tic-Tac-Toe AI` window.
+
+---
+
 ## CODSOFT Internship Details
 
 - **Organization**: CODSOFT
 - **Track**: Artificial Intelligence Internship
-- **Task**: Task 3 – Tic-Tac-Toe AI (Final Task)
+- **Task**: Task 3 – Tic-Tac-Toe AI (CodSoft AI Internship Catalog Task 2)
 - **Author**: Adithi Murali
