@@ -114,6 +114,26 @@ def get_bot_response(user_input):
             "Sorry, I didn't understand that. Try asking about the time, date, "
             "Python basics, or say 'help' to see what I can do."
         )
+def _is_exit_command(user_input: str) -> bool:
+    """Return True if the user message is a goodbye/exit command."""
+    cleaned = (
+        user_input.strip()
+        .lower()
+        .replace("?", "")
+        .replace("!", "")
+        .replace(".", "")
+        .replace(",", "")
+    )
+    words = cleaned.split()
+    return (
+        "bye" in words
+        or "goodbye" in words
+        or "exit" in words
+        or "quit" in words
+        or "see you" in cleaned
+    )
+
+
 def start_chatbot():
     print("\n================================")
     print("   Welcome to RuleBot!")
@@ -121,12 +141,16 @@ def start_chatbot():
     print("Type 'bye', 'exit', or 'quit' to end the chat.")
 
     while True:
-        user_input = input("\nYou: ")
+        try:
+            user_input = input("\nYou: ")
+        except (KeyboardInterrupt, EOFError):
+            print("\nRuleBot: Goodbye! Have a great day ahead.")
+            break
 
         response = get_bot_response(user_input)
         print("RuleBot:", response)
 
-        if user_input.strip().lower() in ["bye", "exit", "quit"]:
+        if _is_exit_command(user_input):
             break
 
 
