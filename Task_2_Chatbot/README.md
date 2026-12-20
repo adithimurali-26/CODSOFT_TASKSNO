@@ -1,5 +1,7 @@
 # CODSOFT Internship – Task 2: Chatbot with Rule-Based Responses
 
+> Implements **CodSoft AI Internship Catalog Task 1: Chatbot with Rule-Based Responses** (located in `Task_2_Chatbot/`).
+
 ## Project Description
 A simple terminal-based rule-based chatbot built with pure Python. It responds to user messages using predefined `if-elif-else` rules and basic keyword matching without using machine learning, web frameworks, or external AI APIs.
 
@@ -45,6 +47,11 @@ Task_2_Chatbot/
 python3 chatbot.py
 ```
 
+## Usage Instructions
+1. Run `python3 chatbot.py` (or `python3 app.py` for the alternative runner) from inside `Task_2_Chatbot/`.
+2. Type a message at the `You:` prompt and press **Enter**.
+3. Type `bye`, `goodbye`, `exit`, `quit`, or `see you` (or press `Ctrl+C` / `Ctrl+D`) to end the conversation.
+
 ## Sample Input / Output
 ```text
 ================================
@@ -70,3 +77,9 @@ RuleBot: You're welcome! Let me know if you need help with anything else.
 You: bye
 RuleBot: Goodbye! Have a great day ahead.
 ```
+
+## Troubleshooting
+- **`python3: command not found`:** On Windows, try `python chatbot.py` or `py chatbot.py` instead of `python3 chatbot.py`.
+- **`ModuleNotFoundError: No module named 'chatbot'` when running `app.py`:** Make sure you `cd Task_2_Chatbot` before running `python3 app.py`.
+- **Unexpected fallback response:** RuleBot uses predefined keyword matching (`if-elif-else`). Try phrasing your question with supported keywords (e.g., `time`, `date`, `Python`, `variable`, `loop`, `function`, `list`, `joke`, `help`).
+
